@@ -1,0 +1,1 @@
+yolo/detect/predict10/testvideo.avi filter=lfs diff=lfs merge=lfs -text
